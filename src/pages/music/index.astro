@@ -6,8 +6,8 @@ import { getPublishedMusic } from "../../lib/content";
 
 const tracks = await getPublishedMusic();
 
-// Latest-video embed from the YouTube channel. Set to false to hide it
-// (YouTubeEmbed fetches the channel feed at build to find the newest video).
+// Latest-video embed from the YouTube channel. Set to false to hide it.
+// The player always opens on the newest upload; no redeploy needed.
 const SHOW_YOUTUBE = true;
 ---
 
