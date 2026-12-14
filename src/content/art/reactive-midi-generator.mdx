@@ -1,0 +1,57 @@
+---
+title: Reactive MIDI Generator
+year: 2026
+order: -2
+summary: |-
+  My ambition is to combine light, sound and reactivity into individual works and this was my first attempt to do that. The core idea was to make a playable instrument that allowed two people to play chords together. 
+
+  This evolved into a midi instrument conceptually similar to a theremin, except polyphonic and playable by more than one person.
+
+  The core functionality was quite simple to implement, however the design, while compact, presents some issues as it is very easy to trigger multiple notes simultaneously and there is a limit to how easy this is to mitigate in software.
+
+  My initial idea was to incorporate sound generation into the device, however I ultimately decided during the design process to produce it as a midi instrument, allowing connection to a variety of midi controlled sound sources.
+
+  In the video here it is connected to a laptop running a soft synthesizer but could be just as easily connected to a hardware synth instead, or any other midi controllable device
+heroVideo: /media/art/reactive-midi-generator/hero-loop.mp4?v=1
+heroPoster: /media/art/reactive-midi-generator/poster.jpg?v=1
+heroTile: /media/art/reactive-midi-generator/tile.jpg?v=1
+video: /media/art/reactive-midi-generator/performance.mp4?v=1
+videoPoster: /media/art/reactive-midi-generator/performance.jpg?v=1
+videoAudio: true
+specs:
+  illumination: An LED ring in each of the 12 cells, brightness is velocity sensitive. The colour denotes the triggered note
+  dimensions: 450mm x 300mm
+  controller: ESP32
+  power: USB & 5V DC (For the LEDs)
+  materials:
+    - PLA
+    - ESP32
+    - WS2811 LEDs
+    - VL53L1X sensors
+    - TCA9548A Multiplexer
+gallery:
+  - src: /media/art/reactive-midi-generator/model-1.jpg
+    alt: 3D model, cells and base
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-1.jpg
+    alt: First three cells with their LED rings and sensors
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-2.jpg
+    alt: Testing the sensor readings
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-3.jpg
+    alt: All twelve cells clipped together
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-4.jpg
+    alt: Wiring inside the base
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-5.jpg
+    alt: LED rings lit up
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-6.jpg
+    alt: Finished, next to the laptop running the synth
+    fieldGroup: galleryImage
+  - src: /media/art/reactive-midi-generator/build-7.jpg
+    alt: Finished, from above
+    fieldGroup: galleryImage
+---

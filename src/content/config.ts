@@ -37,6 +37,8 @@ const art = defineCollection({
     /** Optional longer video with play controls, shown between the text and the gallery. */
     video: mediaPath.nullable().optional(),
     videoPoster: mediaPath.nullable().optional(),
+    /** The video has a soundtrack: show the mute button. Default false (silent). */
+    videoAudio: z.boolean().default(false),
     specs: z.object({
       dimensions: z.string().optional(),
       controller: z.string().optional(),
